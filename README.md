@@ -27,6 +27,8 @@ Consumer Analytics, HR Analytics, Pricing Analytics or Social Analytics.
        width="100%">
 </p>
 
+### Tools
+
 &nbsp;&nbsp;&nbsp;**Data Analytics:** `pandas` · `NumPy` · `tidyverse` . `Power BI`
 
 &nbsp;&nbsp;&nbsp;**Machine Learning:** `scikit-learn` · `TensorFlow` · `caret`
