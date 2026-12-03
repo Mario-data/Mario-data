@@ -9,15 +9,15 @@ I have worked on data projects in Python and R with different focuses, ranging f
 
 ### Areas of Expertise & Projects
 
-#### 01. [Statistics & Psychometrics](https://github.com/Mario-data/Statistics-and-Psychometrics)
+#### . [Statistics & Psychometrics](https://github.com/Mario-data/Statistics-and-Psychometrics)
 
 Statistical models, psychometrics, biostatistics such as factor analysis, scale validation, DIF or regressions.
 
-#### 02. [Machine Learning](https://github.com/Mario-data/Machine-Learning)
+#### . [Machine Learning](https://github.com/Mario-data/Machine-Learning)
 
 Predictive modeling, supervised and unsupervised learning, neural networks and AI applications.
 
-#### 03. [Data Analytics](https://github.com/Mario-data/Data-Analytics)
+#### . [Data Analytics](https://github.com/Mario-data/Data-Analytics)
 
 Consumer Analytics, HR Analytics, Pricing Analytics or Social Analytics.
 
