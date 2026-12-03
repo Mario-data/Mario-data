@@ -1,5 +1,5 @@
 <h2 align="center">
-  <strong> Data Science | Psychometrics | Data Analytics & Machine Learning </strong><br>
+  <strong> Data Science & Psychometrics </strong><br>
 </h2>
 <p align="center"> 🖥️📈🧠 </p>
 
