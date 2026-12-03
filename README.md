@@ -19,7 +19,7 @@ Predictive modeling, supervised and unsupervised learning, neural networks and A
 
 #### . [Data Analytics](https://github.com/Mario-data/Data-Analytics)
 
-Consumer Analytics, HR Analytics, Pricing Analytics or Social Analytics.
+Application in contexts like Consumer, HR, Pricing or Social analytics.
 
 <p align="center">
   <img src="assets/behavioral_data_science_overview.gif"
