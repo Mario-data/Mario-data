@@ -19,6 +19,13 @@ Predictive modeling, supervised and unsupervised learning, neural networks and A
 
 #### 03. [Data Analytics](https://github.com/Mario-data/Data-Analytics)
 
+<p align="center">
+  <img src="assets/behavioral_data_science_overview.gif"
+       alt="Behavioral Data Science"
+       width="100%">
+</p>
+
+
 Consumer Analytics, HR Analytics, Pricing Analytics or Social Analytics.
       
 &nbsp;&nbsp;&nbsp;**Data Analytics:** `pandas` · `NumPy` · `tidyverse` . `Power BI`
@@ -32,11 +39,3 @@ Consumer Analytics, HR Analytics, Pricing Analytics or Social Analytics.
 &nbsp;&nbsp;&nbsp;**Databases:** `SQL` · `NoSQL`
 
 &nbsp;&nbsp;&nbsp;**Network Analysis:** `Gephi`
-
-
-<p align="center">
-  <img src="assets/behavioral_data_science_overview.gif"
-       alt="Behavioral Data Science"
-       width="100%">
-</p>
-
